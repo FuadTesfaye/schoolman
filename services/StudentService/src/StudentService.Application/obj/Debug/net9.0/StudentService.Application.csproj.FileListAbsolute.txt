@@ -1,0 +1,15 @@
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentService.Application.csproj.AssemblyReference.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentService.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentService.Application.AssemblyInfoInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentService.Application.AssemblyInfo.cs
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentService.Application.csproj.CoreCompileInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Application/bin/Debug/net9.0/StudentService.Application.deps.json
+/home/user/hosphack/services/StudentService/src/StudentService.Application/bin/Debug/net9.0/StudentService.Application.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Application/bin/Debug/net9.0/StudentService.Application.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Application/bin/Debug/net9.0/StudentService.Domain.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Application/bin/Debug/net9.0/StudentService.Domain.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentS.7AD106C8.Up2Date
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentService.Application.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/refint/StudentService.Application.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/StudentService.Application.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Application/obj/Debug/net9.0/ref/StudentService.Application.dll

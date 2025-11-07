@@ -1,0 +1,11 @@
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/bin/Release/net9.0/StudentService.Domain.deps.json
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/bin/Release/net9.0/StudentService.Domain.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/bin/Release/net9.0/StudentService.Domain.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/StudentService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/StudentService.Domain.AssemblyInfoInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/StudentService.Domain.AssemblyInfo.cs
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/StudentService.Domain.csproj.CoreCompileInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/StudentService.Domain.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/refint/StudentService.Domain.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/StudentService.Domain.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Domain/obj/Release/net9.0/ref/StudentService.Domain.dll

@@ -1,0 +1,6 @@
+@EnrollmentService.API_HostAddress = http://localhost:5048
+
+GET {{EnrollmentService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

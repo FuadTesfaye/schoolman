@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xtep6JHNoZY=",
+  "success": true,
+  "projectFilePath": "/home/user/hosphack/services/StudentService/src/StudentService.Application/StudentService.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/user/.nuget/packages/mediatr/11.1.0/mediatr.11.1.0.nupkg.sha512",
+    "/home/user/.nuget/packages/mediatr.contracts/1.0.1/mediatr.contracts.1.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

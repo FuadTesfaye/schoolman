@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "hpsduhfHrRM=",
+  "success": true,
+  "projectFilePath": "/home/user/hosphack/services/EnrollmentService/src/EnrollmentService.API/EnrollmentService.API.csproj",
+  "expectedPackageFiles": [
+    "/home/user/.nuget/packages/microsoft.aspnetcore.openapi/9.0.4/microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "/home/user/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

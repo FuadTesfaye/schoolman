@@ -1,0 +1,7 @@
+/home/user/hosphack/services/StudentService/src/StudentService.API/obj/Release/net9.0/StudentService.API.csproj.AssemblyReference.cache
+/home/user/hosphack/services/StudentService/src/StudentService.API/obj/Release/net9.0/StudentService.API.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/hosphack/services/StudentService/src/StudentService.API/obj/Release/net9.0/StudentService.API.AssemblyInfoInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.API/obj/Release/net9.0/StudentService.API.AssemblyInfo.cs
+/home/user/hosphack/services/StudentService/src/StudentService.API/obj/Release/net9.0/StudentService.API.csproj.CoreCompileInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.API/obj/Release/net9.0/StudentService.API.MvcApplicationPartsAssemblyInfo.cs
+/home/user/hosphack/services/StudentService/src/StudentService.API/obj/Release/net9.0/StudentService.API.MvcApplicationPartsAssemblyInfo.cache

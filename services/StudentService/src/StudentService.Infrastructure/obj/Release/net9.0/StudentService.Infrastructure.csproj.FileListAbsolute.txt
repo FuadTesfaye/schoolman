@@ -1,0 +1,17 @@
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/bin/Release/net9.0/StudentService.Infrastructure.deps.json
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/bin/Release/net9.0/StudentService.Infrastructure.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/bin/Release/net9.0/StudentService.Infrastructure.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/bin/Release/net9.0/StudentService.Application.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/bin/Release/net9.0/StudentService.Domain.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/bin/Release/net9.0/StudentService.Application.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/bin/Release/net9.0/StudentService.Domain.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentService.Infrastructure.csproj.AssemblyReference.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentService.Infrastructure.AssemblyInfoInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentService.Infrastructure.AssemblyInfo.cs
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentService.Infrastructure.csproj.CoreCompileInputs.cache
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentS.3C72AED2.Up2Date
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentService.Infrastructure.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/refint/StudentService.Infrastructure.dll
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/StudentService.Infrastructure.pdb
+/home/user/hosphack/services/StudentService/src/StudentService.Infrastructure/obj/Release/net9.0/ref/StudentService.Infrastructure.dll
